@@ -7,7 +7,7 @@ int main()
     printf("Enter the value as 1 for checking the prime number\n Enter 2 for knowing the smallest divisor and gcd and lcm\n");
     scanf("%d", &choice);
     int n;
-    int num;
+    int n1;
     int sd;
     switch (choice)
     {
@@ -46,18 +46,18 @@ int main()
     case 2:
         // Smallest divisor
         printf("Enter the value of num:\n");
-        scanf("%d", &num);
+        scanf("%d", &n1);
 
-        for (int i = 1; i <num; i++)
+        for (int i = 1; i <n1; i++)
         {
-            if (num%i==0)
+            if (n1%i==0)
             {
                 sd = i;
                 break;
             } 
         }
 
-        printf("The smallest divisor of %d is %d\n", num, sd);
+        printf("The smallest divisor of %d is %d\n", n1, sd);
 
         int a, b;
         int gcd, lcm;
